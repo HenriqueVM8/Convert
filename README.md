@@ -21,3 +21,7 @@ O objetivo é oferecer uma interface simples, prática e intuitiva para usuário
 - **HTML5**  
 - **CSS3** (responsividade com flexbox/grid)  
 - **JavaScript** (cálculo e interação dinâmica)  
+
+## 📄 Licença
+© 2025 Henrique Marcos. Todos os direitos reservados.  
+Nenhuma parte deste projeto pode ser copiada, modificada ou redistribuída sem permissão explícita do autor.
