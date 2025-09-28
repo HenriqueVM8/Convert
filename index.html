@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Covert | Learn</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <img src="assets/logo.svg" alt="">
+
+    <main>
+        <div class="container">
+            <form action="">
+                <label for="value">VALUE</label>
+                <input type="text" id="value" placeholder="0" required>
+
+                <label for="type-coin">COIN</label>
+                <select name="coin" id="type-coin">
+                    <option value="" disabled selected hidden>Select the option</option>
+                    <option value="USD">Dollar</option>
+                    <option value="EUR">Euro</option>
+                    <option value="GBP">Libra</option>
+                </select>
+
+                <button type="submit" class="btn" id="button">
+                    Convert in Reais
+                </button>
+            </form>
+
+            <footer class="show">
+                <div>
+                    <span id="description">€ 1 = R$ 5.35</span>
+                    <h1 id="result">200 €</h1>
+                </div>
+            </footer>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+    l
